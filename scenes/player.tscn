@@ -46,6 +46,7 @@ animations = [{
 [node name="Player" type="Node2D"]
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+texture_filter = 1
 script = ExtResource("1_g2els")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
@@ -59,7 +60,10 @@ autoplay = "idle"
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D"]
 texture_filter = 1
-zoom = Vector2(5, 5)
+zoom = Vector2(4.27, 4.27)
 limit_bottom = 120
 limit_smoothed = true
-position_smoothing_enabled = true
+drag_horizontal_enabled = true
+drag_horizontal_offset = 0.2
+drag_vertical_offset = -0.31
+drag_left_margin = 0.31
